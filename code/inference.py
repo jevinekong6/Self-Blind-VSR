@@ -121,6 +121,7 @@ class Inference:
             sum_psnr = 0.
             sum_ssim = 0.
             n_img = 0
+            
             for k in total_psnr.keys():
                 self.logger.write_log("# Video:{} AVG-PSNR={:.5}, AVG-SSIM={:.4}".format(
                     k, sum(total_psnr[k]) / len(total_psnr[k]), sum(total_ssim[k]) / len(total_ssim[k])))

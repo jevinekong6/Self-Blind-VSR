@@ -1,0 +1,61 @@
+InferenceNoGT - 2026-07-30 19:13:47
+input_path: ../dataset/MyVideos/LR_from_npy/
+model_path: ../pretrain_models/self_blind_vsr_realistic.pt
+result_path: infer_2026-07-30_G[200~X_KyleField_15sl_512px_4X/infer_2026-07-30 19:13:47
+device: cuda
+> testLR_GX_KyleField_15sl_512px__images-frame_003 saved pre_time:0.119s, forward_time:2.04s, post_time:0.227s, total_time:2.39s
+> testLR_GX_KyleField_15sl_512px__images-frame_004 saved pre_time:0.0456s, forward_time:0.327s, post_time:0.384s, total_time:0.756s
+> testLR_GX_KyleField_15sl_512px__images-frame_005 saved pre_time:0.0408s, forward_time:0.334s, post_time:0.384s, total_time:0.759s
+> testLR_GX_KyleField_15sl_512px__images-frame_006 saved pre_time:0.0456s, forward_time:0.34s, post_time:0.385s, total_time:0.77s
+> testLR_GX_KyleField_15sl_512px__images-frame_007 saved pre_time:0.0488s, forward_time:0.344s, post_time:0.385s, total_time:0.778s
+> testLR_GX_KyleField_15sl_512px__images-frame_008 saved pre_time:0.0437s, forward_time:0.362s, post_time:0.493s, total_time:0.898s
+> testLR_GX_KyleField_15sl_512px__images-frame_009 saved pre_time:0.0431s, forward_time:0.428s, post_time:0.519s, total_time:0.99s
+> testLR_GX_KyleField_15sl_512px__images-frame_010 saved pre_time:0.04s, forward_time:0.424s, post_time:0.523s, total_time:0.987s
+> testLR_GX_KyleField_15sl_512px__images-frame_011 saved pre_time:0.0429s, forward_time:0.431s, post_time:0.513s, total_time:0.988s
+> testLR_GX_KyleField_15sl_512px__images-frame_012 saved pre_time:0.0416s, forward_time:0.432s, post_time:0.522s, total_time:0.996s
+> testLR_GX_KyleField_15sl_512px__images-frame_013 saved pre_time:0.0545s, forward_time:0.433s, post_time:0.513s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_014 saved pre_time:0.0415s, forward_time:0.427s, post_time:0.519s, total_time:0.987s
+> testLR_GX_KyleField_15sl_512px__images-frame_015 saved pre_time:0.0444s, forward_time:0.467s, post_time:0.527s, total_time:1.04s
+> testLR_GX_KyleField_15sl_512px__images-frame_016 saved pre_time:0.0417s, forward_time:0.458s, post_time:0.528s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_017 saved pre_time:0.0422s, forward_time:0.435s, post_time:0.524s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_018 saved pre_time:0.0501s, forward_time:0.447s, post_time:0.53s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_019 saved pre_time:0.0427s, forward_time:0.42s, post_time:0.525s, total_time:0.987s
+> testLR_GX_KyleField_15sl_512px__images-frame_020 saved pre_time:0.0547s, forward_time:0.438s, post_time:0.515s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_021 saved pre_time:0.0422s, forward_time:0.462s, post_time:0.535s, total_time:1.04s
+> testLR_GX_KyleField_15sl_512px__images-frame_022 saved pre_time:0.0399s, forward_time:0.448s, post_time:0.525s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_023 saved pre_time:0.0363s, forward_time:0.438s, post_time:0.526s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_024 saved pre_time:0.0421s, forward_time:0.446s, post_time:0.525s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_025 saved pre_time:0.0455s, forward_time:0.438s, post_time:0.522s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_026 saved pre_time:0.0432s, forward_time:0.432s, post_time:0.525s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_027 saved pre_time:0.0395s, forward_time:0.445s, post_time:0.52s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_028 saved pre_time:0.0412s, forward_time:0.424s, post_time:0.521s, total_time:0.987s
+> testLR_GX_KyleField_15sl_512px__images-frame_029 saved pre_time:0.0374s, forward_time:0.43s, post_time:0.518s, total_time:0.985s
+> testLR_GX_KyleField_15sl_512px__images-frame_030 saved pre_time:0.0442s, forward_time:0.43s, post_time:0.52s, total_time:0.994s
+> testLR_GX_KyleField_15sl_512px__images-frame_031 saved pre_time:0.0428s, forward_time:0.434s, post_time:0.55s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_032 saved pre_time:0.0413s, forward_time:0.453s, post_time:0.539s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_033 saved pre_time:0.0412s, forward_time:0.45s, post_time:0.527s, total_time:1.02s
+> testLR_GX_KyleField_15sl_512px__images-frame_034 saved pre_time:0.04s, forward_time:0.433s, post_time:0.51s, total_time:0.983s
+> testLR_GX_KyleField_15sl_512px__images-frame_035 saved pre_time:0.0379s, forward_time:0.448s, post_time:0.526s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_036 saved pre_time:0.0449s, forward_time:0.463s, post_time:0.521s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_037 saved pre_time:0.0402s, forward_time:0.435s, post_time:0.518s, total_time:0.992s
+> testLR_GX_KyleField_15sl_512px__images-frame_038 saved pre_time:0.0398s, forward_time:0.442s, post_time:0.522s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_039 saved pre_time:0.0407s, forward_time:0.436s, post_time:0.525s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_040 saved pre_time:0.046s, forward_time:0.45s, post_time:0.517s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_041 saved pre_time:0.0395s, forward_time:0.444s, post_time:0.531s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_042 saved pre_time:0.0398s, forward_time:0.46s, post_time:0.536s, total_time:1.04s
+> testLR_GX_KyleField_15sl_512px__images-frame_043 saved pre_time:0.0496s, forward_time:0.443s, post_time:0.525s, total_time:1.02s
+> testLR_GX_KyleField_15sl_512px__images-frame_044 saved pre_time:0.0415s, forward_time:0.434s, post_time:0.524s, total_time:0.999s
+> testLR_GX_KyleField_15sl_512px__images-frame_045 saved pre_time:0.049s, forward_time:0.449s, post_time:0.518s, total_time:1.02s
+> testLR_GX_KyleField_15sl_512px__images-frame_046 saved pre_time:0.0404s, forward_time:0.442s, post_time:0.531s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_047 saved pre_time:0.0635s, forward_time:0.446s, post_time:0.511s, total_time:1.02s
+> testLR_GX_KyleField_15sl_512px__images-frame_048 saved pre_time:0.0451s, forward_time:0.432s, post_time:0.512s, total_time:0.989s
+> testLR_GX_KyleField_15sl_512px__images-frame_049 saved pre_time:0.0436s, forward_time:0.443s, post_time:0.523s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_050 saved pre_time:0.0414s, forward_time:0.435s, post_time:0.524s, total_time:1.0s
+> testLR_GX_KyleField_15sl_512px__images-frame_051 saved pre_time:0.0409s, forward_time:0.45s, post_time:0.536s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_052 saved pre_time:0.0415s, forward_time:0.474s, post_time:0.53s, total_time:1.05s
+> testLR_GX_KyleField_15sl_512px__images-frame_053 saved pre_time:0.0411s, forward_time:0.445s, post_time:0.526s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_054 saved pre_time:0.0433s, forward_time:0.428s, post_time:0.52s, total_time:0.992s
+> testLR_GX_KyleField_15sl_512px__images-frame_055 saved pre_time:0.0468s, forward_time:0.453s, post_time:0.528s, total_time:1.03s
+> testLR_GX_KyleField_15sl_512px__images-frame_056 saved pre_time:0.0471s, forward_time:0.425s, post_time:0.52s, total_time:0.992s
+> testLR_GX_KyleField_15sl_512px__images-frame_057 saved pre_time:0.0419s, forward_time:0.447s, post_time:0.519s, total_time:1.01s
+> testLR_GX_KyleField_15sl_512px__images-frame_058 saved pre_time:0.0515s, forward_time:0.425s, post_time:0.522s, total_time:0.998s
